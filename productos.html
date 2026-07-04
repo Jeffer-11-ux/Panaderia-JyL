@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Productos | El Buen Trigo</title>
+<meta name="description" content="Explora el catálogo completo de panes, croissants y ofertas de El Buen Trigo. Busca y agrega tus favoritos al carrito.">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <img src="img/logo.png" alt="Logo de El Buen Trigo" width="46" height="46">
+      <span class="brand-name">El Buen Trigo</span>
+    </a>
+    <nav class="main-nav" data-main-nav id="nav-menu">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html" class="active">Productos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li>
+          <a href="carrito.html" class="cart-link" aria-label="Ver carrito">
+            🛒 Carrito <span class="cart-badge" data-cart-badge>0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <button class="hamburger" data-hamburger aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Catálogo completo</span>
+        <h2>Nuestros productos</h2>
+        <p>Busca por nombre y agrega tus favoritos al carrito.</p>
+      </div>
+
+      <div class="search-bar">
+        <input type="text" id="buscador" placeholder="Buscar producto, por ejemplo: croissant" aria-label="Buscar producto">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="product-card" data-product-card data-nombre="Pan Integral" data-precio="5">
+          <div class="product-img">
+            <img src="img/pan1.jpg" alt="Pan integral artesanal" width="225" height="225" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>Pan Integral</h3>
+            <p class="desc">Harina integral y semillas, crocante por fuera y suave por dentro.</p>
+            <p class="price">S/. 5.00</p>
+            <div class="product-actions">
+              <label class="sr-only" for="qty-1">Cantidad</label>
+              <input class="qty-input" id="qty-1" type="number" value="1" min="1">
+              <button class="btn" data-add-to-cart>Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-card data-nombre="Croissant" data-precio="7">
+          <div class="product-img">
+            <img src="img/pan2.jpg" alt="Croissant de mantequilla" width="500" height="375" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>Croissant</h3>
+            <p class="desc">Hojaldrado clásico de mantequilla, horneado dos veces al día.</p>
+            <p class="price">S/. 7.00</p>
+            <div class="product-actions">
+              <label class="sr-only" for="qty-2">Cantidad</label>
+              <input class="qty-input" id="qty-2" type="number" value="1" min="1">
+              <button class="btn" data-add-to-cart>Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-card data-nombre="Baguette" data-precio="6">
+          <div class="product-img">
+            <img src="img/pan3.jpg" alt="Baguette francesa" width="800" height="445" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>Baguette</h3>
+            <p class="desc">Corteza crujiente y miga suave, receta tradicional francesa.</p>
+            <p class="price">S/. 6.00</p>
+            <div class="product-actions">
+              <label class="sr-only" for="qty-3">Cantidad</label>
+              <input class="qty-input" id="qty-3" type="number" value="1" min="1">
+              <button class="btn" data-add-to-cart>Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-card data-nombre="Bizcochos" data-precio="4">
+          <div class="product-img">
+            <img src="img/pan1.jpg" alt="Bizcochos dulces" width="225" height="225" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>Bizcochos</h3>
+            <p class="desc">Dulces y esponjosos, ideales para acompañar un café o té.</p>
+            <p class="price">S/. 4.00</p>
+            <div class="product-actions">
+              <label class="sr-only" for="qty-4">Cantidad</label>
+              <input class="qty-input" id="qty-4" type="number" value="1" min="1">
+              <button class="btn" data-add-to-cart>Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-card data-nombre="Combo Desayuno" data-precio="10">
+          <div class="product-body">
+            <span class="badge-offer">Oferta</span>
+            <h3>Combo Desayuno</h3>
+            <p class="desc">Pan artesanal + café recién hecho, perfecto para empezar el día.</p>
+            <p class="price">S/. 10.00</p>
+            <div class="product-actions">
+              <button class="btn btn-block" data-add-to-cart>Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-card data-nombre="3 Croissants" data-precio="18">
+          <div class="product-body">
+            <span class="badge-offer">Oferta</span>
+            <h3>3 Croissants</h3>
+            <p class="desc">Llévate 3 croissants de mantequilla al precio especial de trío.</p>
+            <p class="price">S/. 18.00</p>
+            <div class="product-actions">
+              <button class="btn btn-block" data-add-to-cart>Agregar</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-results" data-no-results>No encontramos productos con ese nombre. Intenta con otra búsqueda.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="img/logo.png" alt="" width="34" height="34">
+          <span>El Buen Trigo</span>
+        </div>
+        <p>Pan artesanal horneado todos los días, con recetas familiares e ingredientes seleccionados.</p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>Av. Los Panaderos 123, Huancayo</li>
+          <li>+51 964 123 456</li>
+          <li>hola@elbuentrigo.pe</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span data-year>2026</span> El Buen Trigo. Todos los derechos reservados.
+    </div>
+  </div>
+</footer>
+
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

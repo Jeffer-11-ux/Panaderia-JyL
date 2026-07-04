@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Buen Trigo | Panadería artesanal en Huancayo</title>
+<meta name="description" content="Pan y repostería artesanal horneada todos los días en Huancayo. Descubre nuestros panes, croissants y ofertas del día en El Buen Trigo.">
+<meta property="og:title" content="El Buen Trigo | Panadería artesanal">
+<meta property="og:description" content="Pan y repostería artesanal horneada todos los días en Huancayo.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/pan2.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <img src="img/logo.png" alt="Logo de El Buen Trigo" width="46" height="46">
+      <span class="brand-name">El Buen Trigo</span>
+    </a>
+    <nav class="main-nav" data-main-nav id="nav-menu">
+      <ul>
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li>
+          <a href="carrito.html" class="cart-link" aria-label="Ver carrito">
+            🛒 Carrito <span class="cart-badge" data-cart-badge>0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <button class="hamburger" data-hamburger aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="container hero">
+    <div>
+      <span class="eyebrow">Horneado fresco cada mañana</span>
+      <h1>Pan artesanal con <em>sabor de casa</em></h1>
+      <p>En El Buen Trigo mezclamos recetas familiares con ingredientes seleccionados para hornear pan, croissants y dulces frescos todos los días.</p>
+      <div class="hero-actions">
+        <a href="productos.html" class="btn">Ver productos</a>
+        <a href="nosotros.html" class="btn btn-outline">Conócenos</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="img/pan3.jpg" alt="Baguettes artesanales recién horneadas" width="800" height="445">
+    </div>
+  </section>
+
+  <div class="scallop-divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 28" preserveAspectRatio="none"><path d="M0,0 C 0,20 20,28 30,20 C 40,12 60,12 70,20 C 80,28 100,28 110,20 C 120,12 140,12 150,20 C 160,28 180,28 190,20 C 200,12 220,12 230,20 C 240,28 260,28 270,20 C 280,12 300,12 310,20 C 320,28 340,28 350,20 C 360,12 380,12 390,20 C 400,28 420,28 430,20 C 440,12 460,12 470,20 C 480,28 500,28 510,20 C 520,12 540,12 550,20 C 560,28 580,28 590,20 C 600,12 620,12 630,20 C 640,28 660,28 670,20 C 680,12 700,12 710,20 C 720,28 740,28 750,20 C 760,12 780,12 790,20 C 800,28 820,28 830,20 C 840,12 860,12 870,20 C 880,28 900,28 910,20 C 920,12 940,12 950,20 C 960,28 980,28 990,20 C1000,12 1020,12 1030,20 C1040,28 1060,28 1070,20 C1080,12 1100,12 1110,20 C1120,28 1140,28 1150,20 C1160,12 1180,12 1200,20 L1200,0 Z" fill="var(--color-bg-alt)"/></svg>
+  </div>
+
+  <!-- DESTACADOS -->
+  <section class="section section-alt" id="destacados">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Lo más pedido</span>
+        <h2>Productos destacados</h2>
+        <p>Una selección de nuestros favoritos, horneados en el día.</p>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="product-card" data-nombre="Pan Integral" data-precio="5">
+          <div class="product-img">
+            <img src="img/pan1.jpg" alt="Pan integral artesanal" width="225" height="225" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>Pan Integral</h3>
+            <p class="desc">Elaborado con harina integral y semillas, ideal para el desayuno.</p>
+            <p class="price">S/. 5.00</p>
+            <div class="product-actions">
+              <label class="sr-only" for="qty-pan-integral">Cantidad</label>
+              <input class="qty-input" id="qty-pan-integral" type="number" value="1" min="1">
+              <button class="btn" data-add-to-cart>Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-nombre="Croissant" data-precio="7">
+          <div class="product-img">
+            <img src="img/pan2.jpg" alt="Croissant de mantequilla" width="500" height="375" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>Croissant</h3>
+            <p class="desc">Hojaldrado y con mantequilla, horneado dos veces al día.</p>
+            <p class="price">S/. 7.00</p>
+            <div class="product-actions">
+              <label class="sr-only" for="qty-croissant">Cantidad</label>
+              <input class="qty-input" id="qty-croissant" type="number" value="1" min="1">
+              <button class="btn" data-add-to-cart>Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-nombre="Baguette" data-precio="6">
+          <div class="product-img">
+            <img src="img/pan3.jpg" alt="Baguette francesa" width="800" height="445" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>Baguette</h3>
+            <p class="desc">Corteza crujiente y miga suave, receta tradicional francesa.</p>
+            <p class="price">S/. 6.00</p>
+            <div class="product-actions">
+              <label class="sr-only" for="qty-baguette">Cantidad</label>
+              <input class="qty-input" id="qty-baguette" type="number" value="1" min="1">
+              <button class="btn" data-add-to-cart>Agregar</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTAS -->
+  <section class="section" id="ofertas">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Por tiempo limitado</span>
+        <h2>Ofertas especiales</h2>
+        <p>Combos pensados para compartir o ahorrar en tu compra diaria.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-nombre="Combo Desayuno" data-precio="10">
+          <div class="product-body">
+            <span class="badge-offer">Ahorra S/. 2.00</span>
+            <h3>Combo Desayuno</h3>
+            <p class="desc">Pan artesanal + café recién hecho, perfecto para empezar el día.</p>
+            <p class="price">S/. 10.00</p>
+            <div class="product-actions">
+              <button class="btn btn-block" data-add-to-cart>Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-nombre="3 Croissants" data-precio="18">
+          <div class="product-body">
+            <span class="badge-offer">Ahorra S/. 3.00</span>
+            <h3>3 Croissants</h3>
+            <p class="desc">Llévate 3 croissants de mantequilla al precio especial de trío.</p>
+            <p class="price">S/. 18.00</p>
+            <div class="product-actions">
+              <button class="btn btn-block" data-add-to-cart>Agregar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="container">
+    <div class="cta">
+      <h2>¿Listo para tu próxima horneada?</h2>
+      <p>Visítanos o haz tu pedido para recoger en tienda hoy mismo.</p>
+      <a href="contacto.html" class="btn">Escríbenos</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="img/logo.png" alt="" width="34" height="34">
+          <span>El Buen Trigo</span>
+        </div>
+        <p>Pan artesanal horneado todos los días, con recetas familiares e ingredientes seleccionados.</p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>Av. Los Panaderos 123, Huancayo</li>
+          <li>+51 964 123 456</li>
+          <li>hola@elbuentrigo.pe</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span data-year>2026</span> El Buen Trigo. Todos los derechos reservados.
+    </div>
+  </div>
+</footer>
+
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
